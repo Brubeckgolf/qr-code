@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF QR Code Generator: Link to a PDF, Free Forever | QR Forever</title>
+<meta name="description" content="Make a QR code that opens a PDF: menus, brochures, manuals and CVs. Host the PDF for free, paste the link, and get a QR code that never expires.">
+<link rel="canonical" href="https://qrforever.org/pdf-qr-code-generator/">
+<meta name="theme-color" content="#0d3b2e">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qrforever.org/pdf-qr-code-generator/">
+<meta property="og:title" content="PDF QR Code Generator: Link to a PDF, Free Forever | QR Forever">
+<meta property="og:description" content="Make a QR code that opens a PDF: menus, brochures, manuals and CVs. Host the PDF for free, paste the link, and get a QR code that never expires.">
+<meta property="og:image" content="https://qrforever.org/og/pdf-qr-code-generator.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "PDF QR code", "url": "https://qrforever.org/pdf-qr-code-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Make a QR code that opens a PDF: menus, brochures, manuals and CVs. Host the PDF for free, paste the link, and get a QR code that never expires."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my PDF QR code ask people to sign in?", "acceptedAnswer": {"@type": "Answer", "text": "The file isn't public. Change its sharing to anyone with the link can view."}}, {"@type": "Question", "name": "Will my QR code ever stop working?", "acceptedAnswer": {"@type": "Answer", "text": "No. QR Forever only makes static QR codes: your information is stored inside the pattern itself, with no redirect link, account or subscription behind it. As long as the place it points to exists, the code keeps working."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR Forever", "item": "https://qrforever.org/"}, {"@type": "ListItem", "position": 2, "name": "PDF QR code generator", "item": "https://qrforever.org/pdf-qr-code-generator/"}]}]}</script>
+
+</head>
+<body>
+<header class="hero"><div class="wrap"><div class="top"><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#fff"/><rect x="5" y="5" width="8" height="8" rx="1.5" fill="#0d3b2e"/><rect x="17" y="5" width="8" height="8" rx="1.5" fill="#0d3b2e"/><rect x="5" y="17" width="8" height="8" rx="1.5" fill="#0d3b2e"/><rect x="17" y="17" width="3.5" height="3.5" fill="#0b7a56"/><rect x="21.5" y="21.5" width="3.5" height="3.5" fill="#0b7a56"/><rect x="17" y="21.5" width="3.5" height="3.5" fill="#0d3b2e"/><rect x="21.5" y="17" width="3.5" height="3.5" fill="#0d3b2e"/></svg>QR Forever</a><nav class="nav" aria-label="Main"><a href="/">QR generator</a><a href="/wifi-qr-code-generator/">WiFi</a><a href="/vcard-qr-code-generator/">Contact card</a><a href="/whatsapp-qr-code-generator/">WhatsApp</a><a href="/qr-code-checker/">Will my QR expire?</a><a href="/qr-code-scanner/">Scan QR</a></nav></div>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">PDF QR code</span></nav>
+  <h1>PDF QR code generator</h1>
+  <p class="lede">Point a QR code at any PDF: brochures, manuals, menus or a CV.</p>
+  <div class="card tool">
+  <div class="tabs" id="types" role="tablist" aria-label="What should the code open?"></div>
+  <div class="cols">
+    <div class="form">
+      <div id="fields"></div>
+      <p class="hint" id="hint"></p>
+      <details class="design" id="design"><summary>Design: colours, logo, style</summary>
+        <div class="colors" style="margin-top:12px"><label><span class="lbl">Code colour</span><input type="color" id="fg" value="#000000"></label><label><span class="lbl">Background</span><input type="color" id="bg" value="#ffffff"></label><button class="btn small" id="swap" type="button" title="Swap colours">⇄</button></div>
+        <div class="grid2">
+          <label><span class="lbl">Style</span><select id="style"><option value="square">Squares</option><option value="dots">Dots</option></select></label>
+          <label><span class="lbl">Error correction</span><select id="ecl"><option value="L">Low (7%): smallest code</option><option value="M">Medium (15%): recommended</option><option value="Q">High (25%)</option><option value="H">Highest (30%): for logos and rough use</option></select></label>
+          <label><span class="lbl">White border</span><select id="margin"><option value="2">Thin</option><option value="4">Standard</option><option value="6">Wide</option></select></label>
+          <label><span class="lbl">PNG size</span><select id="px"><option value="512">512 px</option><option value="1024">1024 px</option><option value="2048">2048 px (print)</option><option value="4096">4096 px</option></select></label>
+        </div>
+        <label><span class="lbl">Label under the code (optional)</span><input type="text" id="label" maxlength="28" placeholder="e.g. Scan me"></label>
+        <div class="acts" style="margin-top:0;align-items:center"><label class="btn small" style="margin:0">Add logo<input type="file" id="logo" accept="image/*" hidden></label><span id="logoName" class="hint" style="margin:0"></span><button class="linkbtn" id="logoClear" type="button" hidden>Remove logo</button><button class="linkbtn" id="reset" type="button" style="margin-left:auto">Reset design</button></div>
+      </details>
+    </div>
+    <div class="out">
+      <div class="preview" id="preview" aria-live="polite"></div>
+      <p class="verify" id="verify"></p>
+      <p class="meta" id="meta"></p>
+      <p class="warn" id="warn"></p>
+      <div class="acts"><button class="btn primary" id="dlPng" type="button">Download PNG</button><button class="btn" id="dlSvg" type="button">SVG</button><button class="btn" id="copy" type="button">Copy</button><button class="btn" id="print" type="button">Print</button></div>
+      <p id="flash" role="status"></p>
+      <details><summary>What's inside the code</summary><pre id="encoded"></pre></details>
+    </div>
+  </div>
+</div><ul class="trust"><li>Never expires</li><li>No sign-up</li><li>No scan limits</li><li>Made on your device</li></ul>
+</div></header>
+<main>
+<section class="band sec"><div class="wrap"><h2>How it works</h2><div class="steps"><div class="step"><b>1</b><h3>Host your PDF</h3><p>Upload it to your website, Google Drive, OneDrive or Dropbox.</p></div><div class="step"><b>2</b><h3>Make the link public</h3><p>Set sharing to anyone with the link can view, then copy the link.</p></div><div class="step"><b>3</b><h3>Paste it here</h3><p>Download the code and print it.</p></div></div></div></section><section class="band sec alt"><div class="wrap prose"><h2>Why we don't host files</h2><p>Sites that host your PDF for you usually make a dynamic code, and the file disappears if your plan ends. Hosting it yourself keeps you in control, and the code never expires. Keep the same link when updating the file, for example with Google Drive's Manage versions, and the code stays valid.</p></div></section>
+<section class="band sec"><div class="wrap prose faq"><h2>Questions</h2><details><summary>Why does my PDF QR code ask people to sign in?</summary><p>The file isn&#x27;t public. Change its sharing to anyone with the link can view.</p></details><details><summary>Will my QR code ever stop working?</summary><p>No. QR Forever only makes static QR codes: your information is stored inside the pattern itself, with no redirect link, account or subscription behind it. As long as the place it points to exists, the code keeps working.</p></details></div></section>
+<section class="band sec alt"><div class="wrap"><h2>More free QR tools</h2><div class="more"><a href="/"><strong>QR code generator</strong><span>Links, text and every other type.</span></a><a href="/wifi-qr-code-generator/"><strong>WiFi QR code</strong><span>Guests join your network by scanning.</span></a><a href="/vcard-qr-code-generator/"><strong>Contact card QR</strong><span>Business cards that save straight to contacts.</span></a><a href="/whatsapp-qr-code-generator/"><strong>WhatsApp QR code</strong><span>Open a chat with you in one scan.</span></a><a href="/qr-code-checker/"><strong>QR code expiry checker</strong><span>Find out if a printed code can be switched off.</span></a><a href="/qr-code-scanner/"><strong>QR code scanner</strong><span>Read a code from a screenshot or photo.</span></a><a href="/email-qr-code-generator/"><strong>Email QR code</strong><span>Open a ready-written email.</span></a><a href="/phone-qr-code-generator/"><strong>Phone QR code</strong><span>Scan to call your number.</span></a><a href="/sms-qr-code-generator/"><strong>SMS QR code</strong><span>Open a pre-written text message.</span></a><a href="/text-qr-code-generator/"><strong>Text QR code</strong><span>Any text, readable offline.</span></a><a href="/event-qr-code-generator/"><strong>Event QR code</strong><span>Add to calendar in one scan.</span></a><a href="/location-qr-code-generator/"><strong>Location QR code</strong><span>Open a place in Google Maps.</span></a><a href="/google-review-qr-code/"><strong>Google review QR</strong><span>Send customers straight to review you.</span></a><a href="/menu-qr-code-generator/"><strong>Menu QR code</strong><span>Table codes with no monthly fee.</span></a><a href="/instagram-qr-code-generator/"><strong>Instagram QR code</strong><span>Grow followers from print.</span></a><a href="/youtube-qr-code-generator/"><strong>YouTube QR code</strong><span>Link print to a video or channel.</span></a><a href="/qr-code-with-logo/"><strong>QR code with logo</strong><span>Brand it without breaking it.</span></a><a href="/do-qr-codes-expire/"><strong>Do QR codes expire?</strong><span>Static vs dynamic, and how to tell.</span></a><a href="/qr-code-not-working/"><strong>QR code not working?</strong><span>9 reasons a code won&#x27;t scan, fixed.</span></a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="fcols"><div><strong>Generators</strong><a href="/">QR code generator</a><a href="/wifi-qr-code-generator/">WiFi QR code</a><a href="/vcard-qr-code-generator/">Contact card QR</a><a href="/whatsapp-qr-code-generator/">WhatsApp QR code</a><a href="/qr-code-checker/">QR code expiry checker</a><a href="/qr-code-scanner/">QR code scanner</a><a href="/email-qr-code-generator/">Email QR code</a><a href="/phone-qr-code-generator/">Phone QR code</a><a href="/sms-qr-code-generator/">SMS QR code</a><a href="/text-qr-code-generator/">Text QR code</a><a href="/event-qr-code-generator/">Event QR code</a><a href="/location-qr-code-generator/">Location QR code</a><a href="/google-review-qr-code/">Google review QR</a><a href="/menu-qr-code-generator/">Menu QR code</a><a href="/pdf-qr-code-generator/">PDF QR code</a><a href="/instagram-qr-code-generator/">Instagram QR code</a><a href="/youtube-qr-code-generator/">YouTube QR code</a><a href="/qr-code-with-logo/">QR code with logo</a></div><div><strong>Guides</strong><a href="/do-qr-codes-expire/">Do QR codes expire?</a><a href="/qr-code-not-working/">QR code not working?</a></div><div><strong>QR Forever</strong><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></div></div><p>QR Forever makes static QR codes that never expire. QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p></div></footer>
+<script>window.QRP={"type": "url", "urlPlaceholder": "https://drive.google.com/file/d/\u2026"}</script><script src="/assets/qr.js" defer></script><script src="/assets/app.js" defer></script>
+</body>
+</html>
